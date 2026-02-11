@@ -1,0 +1,36 @@
+.leave__link {
+    position: absolute;
+    right: 10%;
+    top: 5%;
+}
+
+.leaveButton {
+    width: 100px;
+    height: 100px;
+}
+
+.box {
+    background-color: crimson;
+    text-align: center;
+}
+
+.second__input {
+    display: inline;
+    width: 250px;
+    margin-top: 50px;
+}
+
+.game__space {
+    position: relative;
+    width: 80%;
+    height: 400px;
+    margin: 200px auto;
+    background-color: gray;
+}
+
+.square {
+    position: absolute;
+    background-color: cyan;
+    width: 40px;
+    height: 40px;
+}
